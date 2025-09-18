@@ -1,0 +1,22 @@
+{
+  "gitSyncId": "68cb9eaa0966e33fb464558a_c491cbda-9d8d-4030-85aa-bc7828416701",
+  "id": "UIModule1_JSObject1",
+  "isPublic": false,
+  "unpublishedCollection": {
+    "contextType": "MODULE",
+    "moduleId": "UIModule1",
+    "name": "JSObject1",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "myVar1",
+        "value": "[]"
+      },
+      {
+        "name": "myVar2",
+        "value": "{}"
+      }
+    ]
+  }
+}
